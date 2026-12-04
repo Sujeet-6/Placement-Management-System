@@ -1,7 +1,7 @@
 Name: Asha
 Branch: CSE
 
-CGPA: 8.1
+CGPA: 8.4
 
 
 
@@ -13,4 +13,4 @@ Eligibility: Eligible
 
 
 
-Contact: asha@example.com
+Contact: asha.new@example.com
