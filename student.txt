@@ -1,0 +1,16 @@
+Name: Asha
+Branch: CSE
+
+CGPA: 8.1
+
+
+
+Backlogs: 0
+
+
+
+Eligibility: Pending
+
+
+
+Contact: asha@example.com
