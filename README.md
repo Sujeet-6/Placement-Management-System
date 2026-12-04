@@ -1,1 +1,2 @@
-# Placement Management System - Student Profile Module by Dev1
+# Placement Management System
+Modules: Student Profile (Dev1), Company Jobs (Dev2)
