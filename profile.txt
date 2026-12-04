@@ -1,1 +1,2 @@
 Student profile module: registration form
+Profile validation rules
