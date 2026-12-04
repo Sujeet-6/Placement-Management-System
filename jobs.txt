@@ -1,1 +1,2 @@
 Company job posting module: job form
+Job posting validation: deadline and salary required
