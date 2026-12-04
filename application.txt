@@ -1,1 +1,2 @@
 Placement application module: application form
+Application rule: one active application per student
